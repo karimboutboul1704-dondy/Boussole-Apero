@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Boussole Apéro" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <title>Boussole Apéro</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #111113;
+      --surface-2: #18181b;
+      --border: #26262a;
+      --text: #f5f5f7;
+      --muted: #8e8e93;
+      --accent: #ff3b30;
+      --accent-glow: rgba(255, 59, 48, 0.35);
+      --green: #30d158;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+    }
+
+    .app {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100dvh;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: max(14px, env(safe-area-inset-top)) 18px max(16px, env(safe-area-inset-bottom));
+    }
+
+    /* Top Status Bar */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 32px;
+    }
+
+    .gps-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      max-width: 76%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #636366;
+      flex-shrink: 0;
+    }
+    .dot.live {
+      background: var(--green);
+      box-shadow: 0 0 8px rgba(48, 209, 88, 0.7);
+    }
+    .dot.warn {
+      background: #ff9f0a;
+    }
+    .dot.err {
+      background: var(--accent);
+    }
+
+    .icon-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .icon-btn:active {
+      transform: scale(0.94);
+      background: var(--surface-2);
+    }
+    .spinning svg {
+      animation: spin 0.9s linear infinite;
+    }
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Center Compass Stage */
+    .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      gap: 18px;
+      padding: 6px 0;
+    }
+
+    .compass-wrap {
+      position: relative;
+      width: min(64vw, 252px);
+      height: min(64vw, 252px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .compass-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 45%, #161619 0%, #0b0b0d 72%, #070708 100%);
+      border: 2px solid #28282d;
+      box-shadow:
+        0 0 0 1px #121215,
+        inset 0 2px 14px rgba(0, 0, 0, 0.9),
+        0 14px 40px rgba(0, 0, 0, 0.85);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .compass-wrap.aligned .compass-ring {
+      border-color: rgba(255, 59, 48, 0.65);
+      box-shadow:
+        0 0 26px var(--accent-glow),
+        inset 0 2px 14px rgba(0, 0, 0, 0.9);
+    }
+
+    .compass-svg {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .bearing-caption {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      height: 14px;
+    }
+
+    /* Distance & Segmented Gauge */
+    .readout {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .distance-val {
+      font-size: clamp(44px, 12vw, 56px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      color: #ffffff;
+    }
+
+    .distance-val span {
+      font-size: 0.62em;
+      font-weight: 700;
+      margin-left: 2px;
+      color: #e5e5ea;
+    }
+
+    .segments {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .seg {
+      width: 11px;
+      height: 16px;
+      border-radius: 3px;
+      background: #1c1c20;
+      border: 1px solid #2a2a30;
+      transition: background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .seg.on {
+      background: #d1d1d6;
+      border-color: #f2f2f7;
+    }
+
+    .seg.hot {
+      background: var(--accent);
+      border-color: #ff6961;
+      box-shadow: 0 0 8px var(--accent-glow);
+    }
+
+    /* Bottom Cards */
+    .bottom-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .filter-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      cursor: pointer;
+      flex: 1;
+      text-align: center;
+    }
+    .chip.active {
+      background: #222226;
+      border-color: #48484f;
+      color: #ffffff;
+    }
+
+    .store-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .store-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .store-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .store-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .store-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px solid #1d1d21;
+    }
+
+    .pager {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mini-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 9px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .mini-btn:active {
+      background: #26262b;
+    }
+    .mini-btn.primary {
+      background: rgba(255, 59, 48, 0.14);
+      border-color: rgba(255, 59, 48, 0.45);
+      color: #ff6961;
+    }
+
+    /* Permission / Error Overlay */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .overlay.hidden {
+      display: none;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 360px;
+      background: #111113;
+      border: 1px solid #2a2a2f;
+      border-radius: 22px;
+      padding: 24px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .modal h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .modal p {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .cta-btn {
+      margin-top: 4px;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 8px 24px var(--accent-glow);
+    }
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .error-box {
+      background: rgba(255, 59, 48, 0.12);
+      border: 1px solid rgba(255, 59, 48, 0.35);
+      color: #ff8a80;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12px;
+      line-height: 1.4;
+      text-align: left;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Top GPS status -->
+    <div class="top-bar">
+      <div class="gps-pill" id="gpsPill">
+        <span class="dot" id="gpsDot"></span>
+        <span id="gpsCoords">En attente du GPS...</span>
+      </div>
+      <button class="icon-btn" id="refreshBtn" title="Actualiser les lieux" aria-label="Actualiser">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+          <polyline points="21 3 21 9 15 9"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Main Compass & Distance -->
+    <main class="stage">
+      <div class="compass-wrap" id="compassWrap">
+        <div class="compass-ring"></div>
+        <svg class="compass-svg" viewBox="0 0 260 260" aria-label="Boussole">
+          <g id="dialTicks"></g>
+          <!-- Rotating Needle Group -->
+          <g id="needleGroup" transform="rotate(0 130 130)">
+            <!-- South / Tail -->
+            <polygon points="122,130 138,130 130,204" fill="#3a3a40" />
+            <!-- North / Target Pointer -->
+            <polygon points="122,130 138,130 130,52" fill="#ff3b30" />
+            <!-- Center Cap -->
+            <circle cx="130" cy="130" r="9" fill="#18181b" stroke="#e5e5ea" stroke-width="2.2" />
+            <circle cx="130" cy="130" r="3" fill="#ff3b30" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="bearing-caption" id="bearingCaption">CALIBRAGE CAPTEURS...</div>
+
+      <div class="readout" id="unitToggle" title="Toucher pour changer m / ft">
+        <div class="distance-val" id="distanceDisplay">--<span>m</span></div>
+        <div class="segments" id="segments"></div>
+      </div>
+    </main>
+
+    <!-- Bottom Filter & Store Card -->
+    <section class="bottom-panel">
+      <div class="filter-row" id="filterRow">
+        <button class="chip active" data-filter="all">Tout</button>
+        <button class="chip" data-filter="shop">Caviste / Alcool</button>
+        <button class="chip" data-filter="bar">Bar / Pub</button>
+        <button class="chip" data-filter="market">Épicerie</button>
+      </div>
+
+      <div class="store-card">
+        <div class="store-top">
+          <div style="min-width:0; flex:1;">
+            <div class="store-tag" id="storeTag">RECHERCHE AUTOUR DE VOUS...</div>
+            <div class="store-name" id="storeName">Localisation en cours</div>
+          </div>
+          <div style="font-size:12px; font-weight:700; color:#8e8e93; white-space:nowrap;" id="storeIndex">0 / 0</div>
+        </div>
+        <div class="store-sub" id="storeAddr">Activez le GPS pour scanner OpenStreetMap</div>
+        <div class="card-actions">
+          <div class="pager">
+            <button class="mini-btn" id="prevBtn">‹ Préc.</button>
+            <button class="mini-btn" id="nextBtn">Suiv. ›</button>
+          </div>
+          <a class="mini-btn primary" id="mapsLink" href="#" target="_blank" rel="noopener">
+            Itinéraire ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Start / Permission Modal -->
+  <div class="overlay" id="startOverlay">
+    <div class="modal">
+      <div style="font-size:34px; line-height:1;">🧭</div>
+      <h2>Boussole Apéro</h2>
+      <p>Pointe en temps réel vers le caviste, bar ou commerce le plus proche grâce à votre <strong>vrai GPS</strong> et au <strong>magnétomètre</strong> de votre iPhone.</p>
+      <div class="error-box" id="errorBox"></div>
+      <button class="cta-btn" id="startBtn">Activer la boussole & le GPS</button>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      // Build dial tick marks
+      const ticksG = document.getElementById("dialTicks");
+      for (let i = 0; i < 60; i++) {
+        const deg = i * 6;
+        const rad = (deg * Math.PI) / 180;
+        const isMajor = i % 5 === 0;
+        const isCardinal = i % 15 === 0;
+        const rOut = 117;
+        const rIn = isCardinal ? 103 : isMajor ? 108 : 112;
+        const x1 = 130 + rIn * Math.sin(rad);
+        const y1 = 130 - rIn * Math.cos(rad);
+        const x2 = 130 + rOut * Math.sin(rad);
+        const y2 = 130 - rOut * Math.cos(rad);
+        const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        line.setAttribute("x1", x1.toFixed(1));
+        line.setAttribute("y1", y1.toFixed(1));
+        line.setAttribute("x2", x2.toFixed(1));
+        line.setAttribute("y2", y2.toFixed(1));
+        line.setAttribute("stroke", isCardinal ? "#8e8e93" : isMajor ? "#48484f" : "#26262b");
+        line.setAttribute("stroke-width", isCardinal ? "2" : "1.2");
+        ticksG.appendChild(line);
+      }
+
+      // Build 12 proximity segments
+      const segWrap = document.getElementById("segments");
+      const segEls = [];
+      for (let i = 0; i < 12; i++) {
+        const d = document.createElement("div");
+        d.className = "seg";
+        segWrap.appendChild(d);
+        segEls.push(d);
+      }
+
+      // State
+      let userLat = null;
+      let userLon = null;
+      let userAcc = null;
+      let lastFetchLat = null;
+      let lastFetchLon = null;
+      let deviceHeading = null; // 0..360 clockwise from North
+      let currentNeedleAngle = 0;
+      let allPlaces = [];
+      let filteredPlaces = [];
+      let selectedIdx = 0;
+      let activeFilter = "all";
+      let unitMode = "m"; // "m" or "ft"
+      let watchId = null;
+      let isFetching = false;
+
+      const OVERPASS_ENDPOINTS = [
+        "https://overpass-api.de/api/interpreter",
+        "https://overpass.kumi.systems/api/interpreter",
+        "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+      ];
+
+      // Elements
+      const startOverlay = document.getElementById("startOverlay");
+      const startBtn = document.getElementById("startBtn");
+      const errorBox = document.getElementById("errorBox");
+      const gpsDot = document.getElementById("gpsDot");
+      const gpsCoords = document.getElementById("gpsCoords");
+      const refreshBtn = document.getElementById("refreshBtn");
+      const needleGroup = document.getElementById("needleGroup");
+      const compassWrap = document.getElementById("compassWrap");
+      const bearingCaption = document.getElementById("bearingCaption");
+      const distanceDisplay = document.getElementById("distanceDisplay");
+      const unitToggle = document.getElementById("unitToggle");
+      const storeTag = document.getElementById("storeTag");
+      const storeName = document.getElementById("storeName");
+      const storeAddr = document.getElementById("storeAddr");
+      const storeIndex = document.getElementById("storeIndex");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+      const mapsLink = document.getElementById("mapsLink");
+
+      function showError(msg) {
+        errorBox.textContent = msg;
+        errorBox.style.display = "block";
+      }
+
+      // Geo math
+      function toRad(d) { return (d * Math.PI) / 180; }
+      function toDeg(r) { return (r * 180) / Math.PI; }
+
+      function haversineMeters(lat1, lon1, lat2, lon2) {
+        const R = 6371000;
+        const dLat = toRad(lat2 - lat1);
+        const dLon = toRad(lon2 - lon1);
+        const a =
+          Math.sin(dLat / 2) ** 2 +
+          Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+        return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+      }
+
+      function bearingDegrees(lat1, lon1, lat2, lon2) {
+        const phi1 = toRad(lat1);
+        const phi2 = toRad(lat2);
+        const dLon = toRad(lon2 - lon1);
+        const y = Math.sin(dLon) * Math.cos(phi2);
+        const x = Math.cos(phi1) * Math.sin(phi2) - Math.sin(phi1) * Math.cos(phi2) * Math.cos(dLon);
+        return (toDeg(Math.atan2(y, x)) + 360) % 360;
+      }
+
+      function cardinalLabel(deg) {
+        const dirs = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSO", "SO", "OSO", "O", "ONO", "NO", "NNO"];
+        return dirs[Math.round(deg / 22.5) % 16];
+      }
+
+      function formatDistance(meters) {
+        if (unitMode === "ft") {
+          const feet = meters * 3.28084;
+          if (feet >= 5280) {
+            return `${(feet / 5280).toFixed(1)}<span>mi</span>`;
+          }
+          return `${Math.round(feet)}<span>ft</span>`;
+        } else {
+          if (meters >= 1000) {
+            return `${(meters / 1000).toFixed(1)}<span>km</span>`;
+          }
+          return `${Math.round(meters)}<span>m</span>`;
+        }
+      }
+
+      function classifyOSM(tags) {
+        const shop = (tags.shop || "").toLowerCase();
+        const amenity = (tags.amenity || "").toLowerCase();
+        const craft = (tags.craft || "").toLowerCase();
+
+        if (["alcohol", "wine", "beverages"].includes(shop) || ["brewery", "winery", "distillery"].includes(craft)) {
+          const label = shop === "wine" ? "Caviste" : craft === "brewery" ? "Brasserie" : craft === "winery" ? "Domaine / Cave" : "Caviste / Spiritueux";
+          return { group: "shop", label, priority: 1 };
+        }
+        if (["bar", "pub", "biergarten", "nightclub"].includes(amenity)) {
+          const label = amenity === "pub" ? "Pub" : amenity === "biergarten" ? "Biergarten" : "Bar";
+          return { group: "bar", label, priority: 2 };
+        }
+        const label = shop === "supermarket" ? "Supermarché" : "Épicerie / Supérette";
+        return { group: "market", label, priority: 3 };
+      }
+
+      function buildAddress(tags) {
+        const parts = [];
+        const street = [tags["addr:housenumber"], tags["addr:street"]].filter(Boolean).join(" ");
+        if (street) parts.push(street);
+        if (tags["addr:city"]) parts.push(tags["addr:city"]);
+        if (tags.opening_hours) parts.push(`Horaires : ${tags.opening_hours}`);
+        return parts.length ? parts.join(" · ") : "Coordonnées OpenStreetMap vérifiées";
+      }
+
+      async function queryOverpassRadius(lat, lon, radius) {
+        const ql = `[out:json][timeout:14];
+(
+  nwr["shop"~"^(alcohol|wine|beverages|supermarket|convenience)$"](around:${radius},${lat},${lon});
+  nwr["amenity"~"^(bar|pub|biergarten)$"](around:${radius},${lat},${lon});
+  nwr["craft"~"^(brewery|winery|distillery)$"](around:${radius},${lat},${lon});
+);
+out center tags;`;
+
+        let lastErr = null;
+        for (const url of OVERPASS_ENDPOINTS) {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 14000);
+          try {
+            const res = await fetch(url, {
+              method: "POST",
+              headers: { "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8" },
+              body: "data=" + encodeURIComponent(ql),
+              signal: controller.signal
+            });
+            clearTimeout(timer);
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const data = await res.json();
+            return data.elements || [];
+          } catch (err) {
+            clearTimeout(timer);
+            lastErr = err;
+          }
+        }
+        throw lastErr || new Error("Serveurs OpenStreetMap indisponibles");
+      }
+
+      async function fetchRealPlaces(force = false) {
+        if (userLat === null || userLon === null || isFetching) return;
+        if (!force && lastFetchLat !== null) {
+          const moved = haversineMeters(lastFetchLat, lastFetchLon, userLat, userLon);
+          if (moved < 120 && allPlaces.length > 0) return;
+        }
+
+        isFetching = true;
+        refreshBtn.classList.add("spinning");
+        storeTag.textContent = "SCAN OPENSTREETMAP EN DIRECT...";
+
+        try {
+          let elements = await queryOverpassRadius(userLat, userLon, 2500);
+          if (elements.length < 3) {
+            elements = await queryOverpassRadius(userLat, userLon, 15000);
+          }
+
+          const seen = new Set();
+          const parsed = [];
+
+          for (const el of elements) {
+            const pLat = el.lat ?? el.center?.lat;
+            const pLon = el.lon ?? el.center?.lon;
+            if (typeof pLat !== "number" || typeof pLon !== "number") continue;
+
+            const tags = el.tags || {};
+            const cls = classifyOSM(tags);
+            const name = tags.name || tags.brand || `${cls.label} (OpenStreetMap)`;
+            const dedupKey = `${name.toLowerCase()}_${pLat.toFixed(4)}_${pLon.toFixed(4)}`;
+            if (seen.has(dedupKey)) continue;
+            seen.add(dedupKey);
+
+            parsed.push({
+              id: `${el.type}_${el.id}`,
+              name,
+              group: cls.group,
+              label: cls.label,
+              priority: cls.priority,
+              lat: pLat,
+              lon: pLon,
+              address: buildAddress(tags),
+              distance: haversineMeters(userLat, userLon, pLat, pLon),
+              bearing: bearingDegrees(userLat, userLon, pLat, pLon)
+            });
+          }
+
+          parsed.sort((a, b) => a.distance - b.distance);
+          allPlaces = parsed;
+          lastFetchLat = userLat;
+          lastFetchLon = userLon;
+          applyFilter(true);
+        } catch (err) {
+          storeTag.textContent = "ERREUR RÉSEAU";
+          storeName.textContent = "Impossible de joindre OpenStreetMap";
+          storeAddr.textContent = "Vérifiez votre connexion 4G/5G puis touchez actualiser.";
+        } finally {
+          isFetching = false;
+          refreshBtn.classList.remove("spinning");
+        }
+      }
+
+      function applyFilter(resetIdx = false) {
+        if (activeFilter === "all") {
+          filteredPlaces = allPlaces.slice(0, 15);
+        } else {
+          filteredPlaces = allPlaces.filter(p => p.group === activeFilter).slice(0, 15);
+        }
+        if (resetIdx || selectedIdx >= filteredPlaces.length) {
+          selectedIdx = 0;
+        }
+        renderUI();
+      }
+
+      function updateMetrics() {
+        if (userLat === null || userLon === null) return;
+        for (const p of allPlaces) {
+          p.distance = haversineMeters(userLat, userLon, p.lat, p.lon);
+          p.bearing = bearingDegrees(userLat, userLon, p.lat, p.lon);
+        }
+        allPlaces.sort((a, b) => a.distance - b.distance);
+        applyFilter(false);
+      }
+
+      function renderUI() {
+        if (userLat !== null && userLon !== null) {
+          const latDir = userLat >= 0 ? "N" : "S";
+          const lonDir = userLon >= 0 ? "E" : "O";
+          const accTxt = userAcc ? ` ±${Math.round(userAcc)}m` : "";
+          gpsCoords.textContent = `${Math.abs(userLat).toFixed(4)}°${latDir} ${Math.abs(userLon).toFixed(4)}°${lonDir}${accTxt}`;
+        }
+
+        const target = filteredPlaces[selectedIdx];
+        if (!target) {
+          distanceDisplay.innerHTML = `--<span>${unitMode}</span>`;
+          segEls.forEach(s => s.className = "seg");
+          storeTag.textContent = "AUCUN LIEU TROUVÉ (15 KM)";
+          storeName.textContent = "Aucun établissement dans cette catégorie";
+          storeAddr.textContent = "Essayez le filtre « Tout » ou déplacez-vous.";
+          storeIndex.textContent = "0 / 0";
+          mapsLink.href = "#";
+          return;
+        }
+
+        distanceDisplay.innerHTML = formatDistance(target.distance);
+
+        // Proximity gauge: 12 segments (full at <= 30m, 1 bar at >= 2000m)
+        const ratio = Math.max(0, Math.min(1, 1 - Math.log10(Math.max(30, target.distance) / 30) / Math.log10(2500 / 30)));
+        const activeBars = Math.max(1, Math.round(ratio * 12));
+        segEls.forEach((el, idx) => {
+          if (idx < activeBars) {
+            el.className = target.distance < 150 ? "seg hot" : "seg on";
+          } else {
+            el.className = "seg";
+          }
+        });
+
+        const card = cardinalLabel(target.bearing);
+        storeTag.textContent = `${target.label} · CAP ${Math.round(target.bearing)}° (${card})`;
+        storeName.textContent = target.name;
+        storeAddr.textContent = target.address;
+        storeIndex.textContent = `${selectedIdx + 1} / ${filteredPlaces.length}`;
+        mapsLink.href = `https://maps.apple.com/?daddr=${target.lat},${target.lon}&dirflg=w`;
+
+        if (deviceHeading === null) {
+          bearingCaption.textContent = `CAP CIBLE : ${Math.round(target.bearing)}° ${card} (BOUSSOLE INACTIVE)`;
+        }
+      }
+
+      // Smooth Compass Animation Loop
+      function animateNeedle() {
+        const target = filteredPlaces[selectedIdx];
+        let desiredAngle = 0;
+
+        if (target) {
+          if (deviceHeading !== null) {
+            desiredAngle = (target.bearing - deviceHeading + 360) % 360;
+            const diff = ((desiredAngle + 180) % 360) - 180;
+            const aligned = Math.abs(diff) <= 10;
+            compassWrap.classList.toggle("aligned", aligned);
+            bearingCaption.textContent = aligned
+              ? `ALIGNÉ · TOUT DROIT (${Math.round(target.bearing)}°)`
+              : `CAP ${Math.round(deviceHeading)}° → CIBLE ${Math.round(target.bearing)}° ${cardinalLabel(target.bearing)}`;
+          } else {
+            desiredAngle = target.bearing;
+          }
+        }
+
+        // Shortest angular step
+        let delta = ((desiredAngle - currentNeedleAngle + 540) % 360) - 180;
+        currentNeedleAngle = (currentNeedleAngle + delta * 0.22 + 360) % 360;
+        needleGroup.setAttribute("transform", `rotate(${currentNeedleAngle.toFixed(2)} 130 130)`);
+
+        requestAnimationFrame(animateNeedle);
+      }
+
+      function handleOrientation(event) {
+        if (typeof event.webkitCompassHeading === "number" && !Number.isNaN(event.webkitCompassHeading)) {
+          deviceHeading = event.webkitCompassHeading;
+        } else if (event.absolute && typeof event.alpha === "number") {
+          deviceHeading = (360 - event.alpha) % 360;
+        } else if (typeof event.alpha === "number" && deviceHeading === null) {
+          deviceHeading = (360 - event.alpha) % 360;
+        }
+      }
+
+      async function initSensorsAndGPS() {
+        errorBox.style.display = "none";
+
+        if (!window.isSecureContext) {
+          showError("Contexte non sécurisé : ouvrez cette page via une adresse https:// dans Safari (pas en fichier local).");
+          return;
+        }
+
+        if (!("geolocation" in navigator)) {
+          showError("La géolocalisation n'est pas prise en charge par ce navigateur.");
+          return;
+        }
+
+        startBtn.textContent = "Autorisation en cours...";
+        startBtn.disabled = true;
+
+        // 1. Request iOS Compass permission on user tap
+        try {
+          if (typeof DeviceOrientationEvent !== "undefined" && typeof DeviceOrientationEvent.requestPermission === "function") {
+            const perm = await DeviceOrientationEvent.requestPermission();
+            if (perm === "granted") {
+              window.addEventListener("deviceorientation", handleOrientation, true);
+            }
+          } else {
+            window.addEventListener("deviceorientationabsolute", handleOrientation, true);
+            window.addEventListener("deviceorientation", handleOrientation, true);
+          }
+        } catch (_) {
+          // Compass optional if denied, GPS still works
+        }
+
+        // 2. Request Real GPS
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            userLat = pos.coords.latitude;
+            userLon = pos.coords.longitude;
+            userAcc = pos.coords.accuracy;
+            gpsDot.className = "dot live";
+            startOverlay.classList.add("hidden");
+            renderUI();
+            fetchRealPlaces(true);
+
+            if (watchId !== null) navigator.geolocation.clearWatch(watchId);
+            watchId = navigator.geolocation.watchPosition(
+              (livePos) => {
+                userLat = livePos.coords.latitude;
+                userLon = livePos.coords.longitude;
+                userAcc = livePos.coords.accuracy;
+                gpsDot.className = "dot live";
+                updateMetrics();
+                fetchRealPlaces(false);
+              },
+              () => {
+                gpsDot.className = "dot warn";
+              },
+              { enableHighAccuracy: true, maximumAge: 5000, timeout: 15000 }
+            );
+          },
+          (err) => {
+            startBtn.disabled = false;
+            startBtn.textContent = "Réessayer l'activation GPS";
+            gpsDot.className = "dot err";
+            if (err.code === 1) {
+              showError("Accès GPS refusé. Dans Safari : touchez l'icône à gauche de l'URL → Réglages du site web → Position → Autoriser, puis rechargez.");
+            } else if (err.code === 2) {
+              showError("Signal GPS indisponible. Vérifiez que le Service de localisation est activé dans Réglages iOS.");
+            } else {
+              showError("Délai GPS dépassé. Sortez à découvert ou vérifiez votre connexion puis réessayez.");
+            }
+          },
+          { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }
+        );
+      }
+
+      // Event Listeners
+      startBtn.addEventListener("click", initSensorsAndGPS);
+
+      refreshBtn.addEventListener("click", () => {
+        if (userLat !== null) {
+          fetchRealPlaces(true);
+        } else {
+          startOverlay.classList.remove("hidden");
+        }
+      });
+
+      unitToggle.addEventListener("click", () => {
+        unitMode = unitMode === "m" ? "ft" : "m";
+        renderUI();
+      });
+
+      prevBtn.addEventListener("click", () => {
+        if (!filteredPlaces.length) return;
+        selectedIdx = (selectedIdx - 1 + filteredPlaces.length) % filteredPlaces.length;
+        renderUI();
+      });
+
+      nextBtn.addEventListener("click", () => {
+        if (!filteredPlaces.length) return;
+        selectedIdx = (selectedIdx + 1) % filteredPlaces.length;
+        renderUI();
+      });
+
+      document.querySelectorAll(".chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+          chip.classList.add("active");
+          activeFilter = chip.dataset.filter;
+          applyFilter(true);
+        });
+      });
+
+      requestAnimationFrame(animateNeedle);
+    })();
+  </script>
+</body>
+</html>
